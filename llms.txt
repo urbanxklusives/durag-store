@@ -1,40 +1,35 @@
 # durag.store
 
-> durag.store is a Toronto-based wave-culture brand in black and metallic
+> durag.store is a Brampton-based wave-culture brand in black and metallic
 > gold. Brand line: "Access Your Excellence." Positioning: "The Gold
 > Standard — Heritage Quality for the Global Wave Culture." The store is
-> NOT selling yet. The launch list is open now.
+> selling now: checkout is open via Payhip at regular prices.
 
 - Main site: https://durag.store/
+- Shop: https://durag.store/shop.html
 - Contact: support@durag.store
 - Instagram: https://instagram.com/duragdotstore
 - TikTok and X: @duragstore
 
 ## Current status (honest)
 
-- The store is not selling yet. There are no products, prices, or checkout
-  on the site today. The home and shop pages show first-drop sections
-  introducing the coming lineup. Do not claim stock, prices, or shipping
-  dates that are not on the site.
-- Launch list: the gold promo strip on every page reads "THE GOLD STANDARD
-  LAUNCH LIST IS OPEN — CODE GOLDSTANDARD LOCKS 15% OFF YOUR FIRST ORDER."
-  The signup form works (live since Nov 14, 2026); signups are collected.
-  The contact and about pages were rebuilt Nov 14, 2026.
+- The collection is live: 12 products and 3 bundles at regular prices,
+  checkout open via Payhip, shipping $9.99 flat Canada-wide. See the shop
+  and collection pages for the current lineup and prices — do not quote
+  prices, stock, or discount codes that are not shown there.
+- Restock list: the signup form on the home and shop pages collects emails
+  for restock and new-colour announcements.
 
-## Planned lineup (categories on the shop page)
+## Lineup (categories on the shop page)
 
 - Durags, wave caps, skull caps, compression caps, bonnets, double durags,
-  dreadlock caps.
-- Planned bundle ladder: 3, 6, 12, 24, 50, and 100 packs. Bundle prices will
-  be announced when products land. No bundle price is published on the site
-  today.
+  dreadlock caps, bandanas, ski masks and balaclavas.
 
 ## The Wave Lab (free guides, live now)
 
 - Blog index: https://durag.store/blog.html (105 free guides: tying,
   brushing, wash method, crown work, wave-cap use, at basic, intermediate,
   and extreme levels)
-- Shop: https://durag.store/shop.html
 - About: https://durag.store/about.html
 - Contact: https://durag.store/contact.html
 - Privacy policy: https://durag.store/privacy-policy.html
