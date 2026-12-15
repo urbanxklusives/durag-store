@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="How to Break In a Stiff New Durag">
-<rect width="1200" height="675" fill="#101010"/>
-<circle cx="1022" cy="90" r="260" fill="#d4af37" opacity="0.22"/>
-<circle cx="1120" cy="620" r="200" fill="#d4af37" opacity="0.16"/>
-<rect x="0" y="0" width="1200" height="14" fill="#d4af37"/>
-<rect x="70" y="86" width="120" height="8" fill="#d4af37"/>
-<text x="70" y="150" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="5" fill="#d4af37">DURAG.STORE</text>
-<text x="70" y="258" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="800" fill="#ffffff"><tspan x="70" dy="0">HOW TO BREAK IN A STIFF</tspan><tspan x="70" dy="84">NEW DURAG</tspan></text>
-<text x="70" y="610" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#ffffff" opacity="0.85">READ THE POST →</text>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0.88"/><stop offset="0.62" stop-color="#000" stop-opacity="0.55"/><stop offset="1" stop-color="#000" stop-opacity="0.08"/></linearGradient></defs>
+<rect width="1200" height="675" fill="#111"/>
+<image href="../brand/durag-black-product.jpg" x="-30" y="0" width="1260" height="675" preserveAspectRatio="xMaxYMin slice"/>
+<rect width="1200" height="675" fill="#3a125c" opacity="0.18"/>
+<rect width="1200" height="675" fill="url(#g)"/>
+<rect width="1200" height="14" fill="#d4af37"/>
+<text x="64" y="96" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="5" fill="#e6c65c">DURAG.STORE</text>
+<text x="64" y="190" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="800" fill="#ffffff"><tspan x="64" dy="0">HOW TO BREAK IN A STIFF</tspan><tspan x="64" dy="62">NEW DURAG</tspan></text>
+<text x="64" y="620" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#ffffff" opacity="0.9">READ THE GUIDE &#8594;</text>
 </svg>
