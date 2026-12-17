@@ -3,7 +3,6 @@
 # (Copilot answers are grounded in the Bing index, so bingbot covers it.)
 User-agent: *
 Allow: /
-Disallow: /privacy-policy-DRAFT.html
 
 User-agent: Googlebot
 Allow: /
