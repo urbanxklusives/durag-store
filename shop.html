@@ -170,7 +170,9 @@
       <h2 id="lines">The collection</h2>
       <p>12 products and 3 bundles at regular prices. Bundles: Wave Starter Kit $33.99, Night Routine Set $33.99 and Full Kit $58.99 CAD. Checkout is open via Payhip, and shipping is $9.99 flat Canada-wide. See the full range on the <a href="/black-friday.html">collection page</a>.</p>
     </div>
-    <div class="grid prods">
+    <div style="margin:16px 0"><label>Sort products <select id="prod-sort" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price low to high</option><option value="high">Price high to low</option><option value="name">Name A-Z</option></select></label></div>
+<script>document.getElementById('prod-sort').addEventListener('change',function(){var g=document.querySelector('.grid.prods');var cards=[].slice.call(g.querySelectorAll('.prod-card'));var price=function(c){var m=c.textContent.match(/\$(\d+\.\d{2})/);return m?parseFloat(m[1]):0};if(this.value=='low')cards.sort(function(a,b){return price(a)-price(b)});if(this.value=='high')cards.sort(function(a,b){return price(b)-price(a)});if(this.value=='name')cards.sort(function(a,b){return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent)});cards.forEach(function(c){g.appendChild(c)})});</script>
+<div class="grid prods">
 <div class="card prod-card">
         <div class="card-media"><img src="assets/brand/durag-black-product.jpg" alt="Satin Tie-Down Durag" style="width:100%;height:190px;object-fit:cover;display:block"><span class="card-media-id">Style D-01</span></div>
         <div class="card-body">
@@ -442,5 +444,5 @@ b.addEventListener('click',function(){window.scrollTo({top:document.documentElem
   if (history.replaceState) history.replaceState(null, '', location.pathname + location.hash);
 })();
 </script>
-<section style="padding:24px;text-align:center"><h2>Shipping &amp; Returns</h2><p>Ships Canada-wide $9.99 flat. Dispatch 3-5 business days, delivery 5-10 business days. 14-day returns on unused items (buyer pays return shipping); damaged or wrong items replaced. Support: support@durag.store.</p><p><a href="/shipping-returns.html">Full shipping &amp; returns policy</a></p></section></body>
+<section style="padding:24px;text-align:center"><h2>Bundles — best value, easy yes</h2><p>Wave Starter Kit $33.99 CAD · Night Routine Set $33.99 CAD · Full Kit $58.99 CAD. One checkout, Canada-wide $9.99 flat shipping.</p><p><a href="/products/bundle-wave-starter-kit.html">Wave Starter Kit</a> · <a href="/products/bundle-night-routine-set.html">Night Routine Set</a> · <a href="/products/bundle-full-kit.html">Full Kit</a></p><h2>Barbers, shops &amp; creators</h2><p>Stock the chair or demo the routine: wholesale and creator-demo inquiries welcome. Email <a href="mailto:support@durag.store">support@durag.store</a> with your shop/channel and quantity — pricing confirmed before any order.</p></section><section style="padding:24px;text-align:center"><h2>Shipping &amp; Returns</h2><p>Ships Canada-wide $9.99 flat. Dispatch 3-5 business days, delivery 5-10 business days. 14-day returns on unused items (buyer pays return shipping); damaged or wrong items replaced. Support: support@durag.store.</p><p><a href="/shipping-returns.html">Full shipping &amp; returns policy</a></p></section></body>
 </html>
